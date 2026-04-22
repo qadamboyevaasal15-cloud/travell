@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelUzbek - Sayohat Agentligi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><i class="fas fa-plane-departure"></i> Travel<span>Uzbek</span></h1>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Bosh sahifa</a></li>
+                    <li><a href="#tours">Turlar</a></li>
+                    <li><a href="#destinations">Manzillar</a></li>
+                    <li><a href="#hotels">Mehmonxonalar</a></li>
+                    <li><a href="#contact">A'loqa</a></li>
+                </ul>
+                <a href="#book" class="btn-primary">Bron qilish</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O'zbekistonni kashf eting</h1>
+            <p>Eng go'zal manzillarni biz bilan kashf eting. G'oyib bo'lmish tarix va go'zal tabiat sizni kutmoqda!</p>
+            <div class="search-box">
+                <div class="search-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Qayerda?">
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-calendar"></i>
+                    <input type="date">
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-user"></i>
+                    <input type="number" placeholder="Mehmonlar" min="1">
+                </div>
+                <button class="btn-search"><i class="fas fa-search"></i> Qidiruv</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="fas fa-guida"></i>
+                    <h3>Mahalliy gidlar</h3>
+                    <p>Tajribali gidlar bilan</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hotel"></i>
+                    <h3>Yaxshi mehmonxonalar</h3>
+                    <p>Eng yaxshi narxlarda</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Transport xizmati</h3>
+                    <p>Quvvaq va xavfsiz</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Ovqatlanish</h3>
+                    <p>3 mahal ovqat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tours" id="tours">
+        <div class="container">
+            <h2 class="section-title">Mashhur Turlar</h2>
+            <div class="tour-grid" id="tourGrid"></div>
+        </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">Mashhur Manzillar</h2>
+            <div class="destination-grid">
+                <div class="destination-card large">
+                    <div class="dest-img">🕌</div>
+                    <div class="dest-info">
+                        <h3>Samarkand</h3>
+                        <p>Afsonaviy shahar - Buyuk Ipak yo'li</p>
+                        <span class="price">2,500,000 so'm dan</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="dest-img">🏛️</div>
+                    <div class="dest-info">
+                        <h3>Buxoro</h3>
+                        <p>Tarixiy qadimiy shahar</p>
+                        <span class="price">2,000,000 so'm dan</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="dest-img">🏔️</div>
+                    <div class="dest-info">
+                        <h3>Chimgan</h3>
+                        <p>Tabiat va tog'lar</p>
+                        <span class="price">1,500,000 so'm dan</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="dest-img">🏰</div>
+                    <div class="dest-info">
+                        <h3>Shahrisabz</h3>
+                        <p>Amir Temur vatani</p>
+                        <span class="price">1,800,000 so'm dan</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="dest-img">🌊</div>
+                    <div class="dest-info">
+                        <h3>Saryarka</h3>
+                        <p>Ko'llar va tabiat</p>
+                        <span class="price">1,200,000 so'm dan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hotels" id="hotels">
+        <div class="container">
+            <h2 class="section-title">Yaxshi Mehmonxonalar</h2>
+            <div class="hotel-grid" id="hotelGrid"></div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Mijozlar fikrlari</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="avatar">👨</div>
+                    <p>"Juda yaxshi tashkil etilgan sayohat! Gidlar juda bilimli va mehribon edi. Samarkandni juda yaxshi ko'rdim!"</p>
+                    <h4>Azamat</h4>
+                    <span>Tashkent</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="avatar">👩</div>
+                    <p>"Birinchi marta sayohatdan shunchalik mamnun bo'ldim. Hammasi mukammal tashkil etilgan edi."</p>
+                    <h4>Dilshoda</h4>
+                    <span>Samarkand</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="avatar">👨</div>
+                    <p>"TravelUzbek ga katta rahmat! Eng yaxshi sayohat tajribam edi. Albatta yana boraman!"</p>
+                    <h4>Bahodir</h4>
+                    <span>Fergana</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="book" id="book">
+        <div class="container">
+            <div class="book-content">
+                <h2>Sayohatingizni bron qiling</h2>
+                <p>Biz bilan bog'laning va eng yaxshi sayohat tajribasini oling!</p>
+                <form class="book-form">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="tel" placeholder="Telefon" required>
+                    <input type="text" placeholder="Qayerda sayohat qilmoqchisiz?" required>
+                    <input type="number" placeholder="Necha kishilan?" min="1" required>
+                    <button type="submit" class="btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-plane-departure"></i> Travel<span>Uzbek</span></h3>
+                    <p>O'zbekistonda eng ishonchli sayohat agentligi. Sizga eng yaxshi sayohat tajribasini taqdim etamiz.</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Tezhavolalar</h4>
+                    <a href="#">Bosh sahifa</a>
+                    <a href="#">Turlar</a>
+                    <a href="#">Mehmonxonalar</a>
+                    <a href="#">A'loqa</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Manzil</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Toshkent, Amir Temur ko'chasi 12</p>
+                    <p><i class="fas fa-phone"></i> +998 90 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@traveluzbek.uz</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TravelUzbek. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
